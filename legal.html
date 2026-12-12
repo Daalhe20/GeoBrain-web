@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GeoBrain · Privacidad y normas</title>
+<meta name="description" content="Política de privacidad, normas de la comunidad y borrado de cuenta de GeoBrain.">
+<style>
+  :root{
+    --bg:#07101E; --card:#0D1C2E; --border:#1A3A5C; --text:#E8EEF7;
+    --muted:#9DB0C8; --accent:#42A5F5; --gold:#FFC107; --red:#EF5350; --green:#66BB6A;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    background-image:radial-gradient(circle at 15% 0%,#12305a 0,transparent 45%),
+                     radial-gradient(circle at 100% 30%,#1b1650 0,transparent 40%);
+    background-attachment:fixed}
+  .wrap{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+  header{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .logo{width:54px;height:54px;border-radius:16px;
+    background:linear-gradient(135deg,#42A5F5,#0D5EA0);display:grid;place-items:center;
+    font-size:28px;box-shadow:0 6px 20px #1a7fd455}
+  h1{font-size:26px;margin:0;font-weight:900;letter-spacing:-.3px}
+  .sub{color:var(--muted);font-size:14px;margin:2px 0 0}
+  .langs{margin-left:auto;display:flex;gap:6px}
+  .langs button{background:var(--card);color:var(--muted);border:1px solid var(--border);
+    border-radius:999px;padding:6px 14px;font-weight:700;cursor:pointer;font-size:14px}
+  .langs button.on{color:#fff;border-color:var(--accent);background:#1a7fd433}
+  nav{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 8px}
+  nav a{color:#fff;text-decoration:none;background:var(--card);border:1px solid var(--border);
+    padding:8px 14px;border-radius:12px;font-weight:700;font-size:14px}
+  nav a:hover{border-color:var(--accent)}
+  section{background:#0d1c2ee6;border:1px solid var(--border);border-radius:20px;
+    padding:22px 22px 10px;margin-top:18px;scroll-margin-top:16px}
+  section h2{margin:0 0 6px;font-size:21px;font-weight:900;display:flex;gap:10px;align-items:center}
+  .dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+  h3{font-size:16px;margin:18px 0 4px;color:#fff}
+  p,li{color:#C9D6E6}
+  ul{padding-left:20px;margin:6px 0}
+  li{margin:3px 0}
+  strong{color:#fff}
+  a{color:var(--accent)}
+  .note{background:#ffc1071a;border:1px solid #ffc10755;border-radius:14px;padding:12px 14px;margin:12px 0}
+  .steps{counter-reset:s;list-style:none;padding:0}
+  .steps li{counter-increment:s;position:relative;padding-left:38px;margin:10px 0}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:1px;width:26px;height:26px;
+    border-radius:50%;background:var(--accent);color:#fff;font-weight:900;font-size:14px;
+    display:grid;place-items:center}
+  footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
+  [data-l]{display:none}
+  body.es [data-l=es], body.en [data-l=en]{display:block}
+  body.es span[data-l=es], body.en span[data-l=en]{display:inline}
+</style>
+</head>
+<body class="es">
+<div class="wrap">
+
+<header>
+  <div class="logo">🧭</div>
+  <div>
+    <h1>GeoBrain</h1>
+    <p class="sub"><span data-l="es">Privacidad, normas y borrado de cuenta</span><span data-l="en">Privacy, rules and account deletion</span></p>
+  </div>
+  <div class="langs">
+    <button id="b-es" onclick="setLang('es')">ES</button>
+    <button id="b-en" onclick="setLang('en')">EN</button>
+  </div>
+</header>
+
+<nav>
+  <a href="#privacidad"><span data-l="es">🛡️ Privacidad</span><span data-l="en">🛡️ Privacy</span></a>
+  <a href="#normas"><span data-l="es">🤝 Normas</span><span data-l="en">🤝 Rules</span></a>
+  <a href="#borrar"><span data-l="es">🗑️ Borrar cuenta</span><span data-l="en">🗑️ Delete account</span></a>
+</nav>
+
+<!-- ═════════════════════════ PRIVACIDAD ═════════════════════════ -->
+<section id="privacidad">
+<div data-l="es">
+  <h2><span class="dot" style="background:var(--green)"></span>Política de privacidad</h2>
+  <p>Última actualización: 11 de diciembre de 2026</p>
+
+  <h3>Quién es el responsable</h3>
+  <p><strong>Daniel Álvarez Herrezuelo</strong> es responsable de la app GeoBrain y de los datos que se tratan en ella. Para cualquier duda o petición sobre tus datos, escribe a <a href="mailto:geobrainapp@gmail.com">geobrainapp@gmail.com</a>.</p>
+
+  <h3>Qué datos guardamos</h3>
+  <ul>
+    <li><strong>Cuenta:</strong> tu email y tu contraseña. Los gestiona Firebase Authentication (Google); la contraseña nunca la vemos y el email no se muestra a otros jugadores.</li>
+    <li><strong>Perfil:</strong> tu nombre de usuario y, si la eliges, tu foto de perfil.</li>
+    <li><strong>Progreso de juego:</strong> récords, puntuaciones, monedas, objetos, sellos del pasaporte y rachas del reto diario.</li>
+    <li><strong>Amigos y chat:</strong> tu lista de amigos, las solicitudes de amistad, los jugadores que bloqueas y los mensajes que envías a tus amigos.</li>
+    <li><strong>Denuncias:</strong> si denuncias a alguien, el motivo y sus últimos mensajes, para poder revisarlo.</li>
+    <li><strong>Datos técnicos:</strong> Firebase puede tratar datos como la dirección IP o identificadores del dispositivo para que el servicio funcione y sea seguro.</li>
+  </ul>
+
+  <h3>Lo que NO hacemos</h3>
+  <ul>
+    <li>No mostramos publicidad ni usamos herramientas de seguimiento publicitario.</li>
+    <li>No vendemos ni cedemos tus datos a nadie.</li>
+    <li>No usamos tu ubicación, tus contactos ni tu micrófono.</li>
+  </ul>
+
+  <h3>Para qué los usamos</h3>
+  <ul>
+    <li>Crear tu cuenta y guardar tu progreso entre dispositivos (base legal: prestarte el servicio que pides).</li>
+    <li>Mostrar los rankings y permitir amigos y chat (misma base legal).</li>
+    <li>Mantener la comunidad segura, revisar denuncias y evitar trampas (base legal: interés legítimo).</li>
+  </ul>
+
+  <h3>Quién puede ver qué</h3>
+  <ul>
+    <li>Otros jugadores ven tu nombre de usuario, tu foto, tus récords y tus sellos en los rankings y en la lista de amigos.</li>
+    <li>Tus mensajes solo los ve el amigo al que se los envías (y nosotros, únicamente si se denuncian).</li>
+    <li>Tu email no lo ve ningún otro jugador.</li>
+  </ul>
+
+  <h3>Dónde se guardan</h3>
+  <p>Los datos se guardan en <strong>Google Firebase</strong> (Google Ireland Ltd. y Google LLC). Algunos servidores pueden estar fuera de la Unión Europea; en ese caso Google aplica las garantías que exige el RGPD, como las cláusulas contractuales tipo de la Comisión Europea.</p>
+
+  <h3>Cuánto tiempo</h3>
+  <p>Mientras tengas la cuenta. Si la borras, se eliminan tu perfil, tu progreso, tus amistades y los mensajes que enviaste. Las denuncias se conservan como máximo 12 meses.</p>
+
+  <h3>Edad mínima</h3>
+  <p>GeoBrain es para personas de <strong>13 años o más</strong>. Si en tu país la ley pide más edad para dar tu consentimiento (en España, 14 años), necesitas permiso de tus padres o tutores para crear una cuenta.</p>
+
+  <h3>Tus derechos</h3>
+  <p>Puedes pedir ver, corregir, llevarte o borrar tus datos, u oponerte a su uso, escribiendo a <a href="mailto:geobrainapp@gmail.com">geobrainapp@gmail.com</a>. Si crees que no hemos atendido bien tu petición, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" rel="noopener">aepd.es</a>) o la autoridad de tu país.</p>
+
+  <h3>Cambios</h3>
+  <p>Si cambiamos esta política, actualizaremos la fecha de arriba y, si el cambio es importante, te avisaremos en la app.</p>
+</div>
+
+<div data-l="en">
+  <h2><span class="dot" style="background:var(--green)"></span>Privacy policy</h2>
+  <p>Last updated: December 11, 2026</p>
+
+  <h3>Who is responsible</h3>
+  <p><strong>Daniel Álvarez Herrezuelo</strong> is responsible for the GeoBrain app and the data processed in it. For any question or request about your data, write to <a href="mailto:geobrainapp@gmail.com">geobrainapp@gmail.com</a>.</p>
+
+  <h3>What data we keep</h3>
+  <ul>
+    <li><strong>Account:</strong> your email and password. They are handled by Firebase Authentication (Google); we never see your password and your email is never shown to other players.</li>
+    <li><strong>Profile:</strong> your username and, if you choose one, your profile picture.</li>
+    <li><strong>Game progress:</strong> records, scores, coins, items, passport stamps and daily challenge streaks.</li>
+    <li><strong>Friends and chat:</strong> your friend list, friend requests, players you block and the messages you send to friends.</li>
+    <li><strong>Reports:</strong> if you report someone, the reason and their latest messages, so we can review it.</li>
+    <li><strong>Technical data:</strong> Firebase may process data such as IP address or device identifiers to run the service securely.</li>
+  </ul>
+
+  <h3>What we do NOT do</h3>
+  <ul>
+    <li>No ads and no advertising trackers.</li>
+    <li>We never sell or share your data.</li>
+    <li>We don't use your location, contacts or microphone.</li>
+  </ul>
+
+  <h3>Why we use it</h3>
+  <ul>
+    <li>To create your account and sync your progress across devices (legal basis: providing the service you ask for).</li>
+    <li>To show rankings and enable friends and chat (same legal basis).</li>
+    <li>To keep the community safe, review reports and prevent cheating (legal basis: legitimate interest).</li>
+  </ul>
+
+  <h3>Who can see what</h3>
+  <ul>
+    <li>Other players see your username, picture, records and stamps in rankings and friend lists.</li>
+    <li>Your messages are only seen by the friend you send them to (and by us, only if they are reported).</li>
+    <li>No other player can see your email.</li>
+  </ul>
+
+  <h3>Where it is stored</h3>
+  <p>Data is stored in <strong>Google Firebase</strong> (Google Ireland Ltd. and Google LLC). Some servers may be outside the European Union; in that case Google applies the safeguards required by the GDPR, such as the European Commission's standard contractual clauses.</p>
+
+  <h3>How long</h3>
+  <p>For as long as you keep your account. If you delete it, your profile, progress, friendships and the messages you sent are removed. Reports are kept for up to 12 months.</p>
+
+  <h3>Minimum age</h3>
+  <p>GeoBrain is for people aged <strong>13 or older</strong>. If the law in your country requires a higher age to give consent, you need permission from a parent or guardian to create an account.</p>
+
+  <h3>Your rights</h3>
+  <p>You can ask to access, correct, export or delete your data, or object to its use, by writing to <a href="mailto:geobrainapp@gmail.com">geobrainapp@gmail.com</a>. You can also complain to your local data protection authority (in Spain, <a href="https://www.aepd.es" target="_blank" rel="noopener">aepd.es</a>).</p>
+
+  <h3>Changes</h3>
+  <p>If we change this policy we will update the date above and, for important changes, let you know in the app.</p>
+</div>
+</section>
+
+<!-- ═════════════════════════ NORMAS ═════════════════════════ -->
+<section id="normas">
+<div data-l="es">
+  <h2><span class="dot" style="background:var(--gold)"></span>Normas de la comunidad</h2>
+  <p>GeoBrain es un viaje compartido. Para que sea divertido para todos:</p>
+  <ul>
+    <li><strong>Respeta a los demás.</strong> Nada de insultos, acoso, amenazas ni mensajes de odio.</li>
+    <li><strong>Nada de contenido inapropiado:</strong> sexual, violento o que haga daño.</li>
+    <li><strong>Protege tus datos.</strong> No compartas tu dirección, teléfono, colegio ni otros datos personales, y no pidas los de nadie.</li>
+    <li><strong>Nombres y fotos apropiados.</strong> Sin palabras ofensivas ni suplantar a otras personas.</li>
+    <li><strong>Sin spam</strong> ni mensajes repetidos o publicidad.</li>
+    <li><strong>Juega limpio.</strong> No modifiques la app ni sus datos para conseguir monedas o récords.</li>
+  </ul>
+  <h3>Si algo va mal</h3>
+  <p>En el chat, pulsa <strong>⋮ → Denunciar</strong> o <strong>Bloquear</strong>. Un jugador bloqueado deja de ser tu amigo y no puede escribirte ni enviarte solicitudes. Revisamos todas las denuncias y podemos borrar contenido o cerrar cuentas que incumplan estas normas.</p>
+  <div class="note">Si alguien te hace sentir incómodo, bloquéalo y cuéntaselo a un adulto de confianza.</div>
+</div>
+
+<div data-l="en">
+  <h2><span class="dot" style="background:var(--gold)"></span>Community rules</h2>
+  <p>GeoBrain is a shared journey. To keep it fun for everyone:</p>
+  <ul>
+    <li><strong>Respect others.</strong> No insults, harassment, threats or hate.</li>
+    <li><strong>No inappropriate content:</strong> sexual, violent or harmful.</li>
+    <li><strong>Protect your data.</strong> Don't share your address, phone, school or other personal details, and don't ask for anyone else's.</li>
+    <li><strong>Appropriate names and pictures.</strong> No offensive words and no impersonating others.</li>
+    <li><strong>No spam</strong>, repeated messages or advertising.</li>
+    <li><strong>Play fair.</strong> Don't modify the app or its data to get coins or records.</li>
+  </ul>
+  <h3>If something goes wrong</h3>
+  <p>In the chat, tap <strong>⋮ → Report</strong> or <strong>Block</strong>. A blocked player is no longer your friend and can't message you or send you requests. We review every report and may remove content or close accounts that break these rules.</p>
+  <div class="note">If someone makes you feel uncomfortable, block them and tell an adult you trust.</div>
+</div>
+</section>
+
+<!-- ═════════════════════════ BORRAR ═════════════════════════ -->
+<section id="borrar">
+<div data-l="es">
+  <h2><span class="dot" style="background:var(--red)"></span>Borrar tu cuenta</h2>
+  <h3>Desde la app (inmediato)</h3>
+  <ol class="steps">
+    <li>Abre GeoBrain y ve a <strong>Ajustes</strong> (tu perfil → Ajustes).</li>
+    <li>En <strong>Cuenta</strong>, pulsa <strong>Borrar cuenta</strong>.</li>
+    <li>Escribe tu contraseña y confirma con <strong>Borrar para siempre</strong>.</li>
+  </ol>
+  <h3>Sin la app</h3>
+  <p>Escribe a <a href="mailto:geobrainapp@gmail.com?subject=Borrar%20cuenta%20GeoBrain">geobrainapp@gmail.com</a> desde el email con el que te registraste, indicando tu nombre de usuario. Borraremos la cuenta en un plazo máximo de 30 días.</p>
+  <h3>Qué se borra</h3>
+  <p>Tu cuenta, perfil, foto, progreso, monedas, sellos, amistades y los mensajes que enviaste. Las denuncias se conservan como máximo 12 meses para la seguridad de la comunidad. No se puede deshacer.</p>
+</div>
+
+<div data-l="en">
+  <h2><span class="dot" style="background:var(--red)"></span>Delete your account</h2>
+  <h3>In the app (instant)</h3>
+  <ol class="steps">
+    <li>Open GeoBrain and go to <strong>Settings</strong> (your profile → Settings).</li>
+    <li>Under <strong>Account</strong>, tap <strong>Delete account</strong>.</li>
+    <li>Enter your password and confirm with <strong>Delete forever</strong>.</li>
+  </ol>
+  <h3>Without the app</h3>
+  <p>Email <a href="mailto:geobrainapp@gmail.com?subject=Delete%20GeoBrain%20account">geobrainapp@gmail.com</a> from the address you signed up with, including your username. We will delete the account within 30 days.</p>
+  <h3>What gets deleted</h3>
+  <p>Your account, profile, picture, progress, coins, stamps, friendships and the messages you sent. Reports are kept for up to 12 months for community safety. This cannot be undone.</p>
+</div>
+</section>
+
+<footer>GeoBrain · <a href="mailto:geobrainapp@gmail.com">geobrainapp@gmail.com</a></footer>
+</div>
+
+<script>
+  function setLang(l){
+    document.body.className = l;
+    document.documentElement.lang = l;
+    document.getElementById('b-es').classList.toggle('on', l === 'es');
+    document.getElementById('b-en').classList.toggle('on', l === 'en');
+    try { localStorage.setItem('gb_lang', l); } catch (e) {}
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('gb_lang'); } catch (e) {}
+  var q = new URLSearchParams(location.search).get('lang');
+  setLang(q || saved || ((navigator.language || 'es').slice(0, 2) === 'es' ? 'es' : 'en'));
+</script>
+</body>
+</html>
